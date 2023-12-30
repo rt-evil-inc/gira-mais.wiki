@@ -1,1 +1,1 @@
-Welcome to the gira wiki!
+Welcome to the Gira+ wiki!
